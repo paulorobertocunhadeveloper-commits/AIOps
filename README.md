@@ -5,6 +5,7 @@ AIOps (Inteligência Artificial para Operações de TI) é a aplicação de IA, 
 
 
 
+
 Principais Funcionalidades e Benefícios
 
 Automação de Tarefas: Automatiza tarefas repetitivas e dispendiosas, como agendamento de workloads, backups e monitoramento de performance. 
@@ -15,6 +16,9 @@ Diagnóstico e Remediação: Identifica a causa raiz dos problemas de forma mais
 
 Melhora na Produtividade: Ao reduzir o esforço humano para tarefas operacionais, as equipes de TI podem se concentrar em projetos de maior valor. 
 Observabilidade Proativa: Permite que as equipes gerenciem e evitem problemas de forma proativa, em vez de apenas reagir a incidentes, através de monitoramento dinâmico e preditivo. 
+
+
+
 
 
 Como Funciona
